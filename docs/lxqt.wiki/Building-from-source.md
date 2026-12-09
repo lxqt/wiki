@@ -85,7 +85,7 @@ pacman --needed -S kguiaddons libkscreen kidletime kwindowsystem solid layer-she
 #### Debian, Derivatives
 
 ```
-apt-get install libkf6guiaddons-dev libkf6idletime-dev libkscreen-dev libkf6windowsystem-dev libkf6solid-dev liblayershellqtinterface-dev
+apt install libkf6guiaddons-dev libkf6idletime-dev libkscreen-dev libkf6windowsystem-dev libkf6solid-dev liblayershellqtinterface-dev
 ```
 
 #### Fedora
@@ -105,7 +105,7 @@ zypper install kguiaddons-devel libkscreen2-devel kidletime-devel kwindowsystem-
 #### Arch Linux
 
 ```
-pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt6 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11  libfm menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
+pacman --needed -S bash libstatgrab alsa-lib libpulse lm_sensors libconfig muparser upower polkit-qt6 sudo xorg-xmessage libxss libxcursor libxcomposite libxcb libxkbcommon-x11 menu-cache gtk-update-icon-cache hicolor-icon-theme xdg-utils xdg-user-dirs oxygen-icons openbox libxslt
 ```
 
 #### Debian, Derivatives (Ubuntu see below)
@@ -195,7 +195,7 @@ This information also applies to compiling the source archives of regular releas
 The component names in the [list above](#compiling) link to their repositories.   
 
 The general approach is something like
-```
+```bash
 mkdir build
 cd build
 cmake <path to sources> -DCMAKE_INSTALL_PREFIX=/usr
@@ -204,7 +204,7 @@ make install
 ```
 The `build` directory should be outside the source directory. Run `cmake` and `make` as a regular user; `make install` requires root privileges to write to the FHS. You can acquire these with `sudo`. As shown in [Scripts to build in one step](#scripts-to-build-in-one-step), use `sudo make install`. When compiling components individually, it may be more convenient to open an additional root session and run `make install` there.   
 
-### Scripts to build in one step
+### Script to build in one step
 
 In addition to hosting the main issue tracker, the [lxqt repository](https://github.com/lxqt/lxqt) provides scripts to compile the latest checkouts of all components from the Git `master` development branch in one step.   
 By default, this repository does not contain source code; instead, it fetches the source through Git submodules (see below).   
@@ -216,7 +216,7 @@ After building, the scripts use `sudo` to acquire root privileges during install
     
 First, prepare a local checkout of the repository and its source code with `git`.   
 We'll start by cloning
-```
+```bash
 git clone https://github.com/lxqt/lxqt.git
 ```
 The repository uses Git submodules for its source code. Initialize and update them with:   
