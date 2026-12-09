@@ -7,7 +7,7 @@ If running the latest development snapshots is your intent, please note that you
 We'll try to be thorough, but you will need basic knowledge of the shell, package management, and compiling with CMake and GNU make.    
 The instructions below should work on any operating system in the *nix ecosystem, including current Linux distributions and BSD. For now, instructions are provided only for Arch Linux, Debian/Ubuntu, Fedora, and openSUSE. Additional distributions may be added.
  
-For Debian, version 12 ("bookworm") is required to build the 1.4.x release, while Debian 13 is required to build version 2.0 and later.
+For Debian, version 13 "Trixie" is required to build versions 2.x up to 2.4, while 2.5 can be built only on version 14 "Forky".
 
 ## Prerequisites
 
@@ -47,7 +47,7 @@ zypper install cmake git
 
 ### Qt
 
-A Qt version ≥ 6.6 is now required. Compiling Qt from source is not trivial and is outside the scope of this document.   
+A Qt version ≥ 10.0 is required at the time of writing, checkout all [minimum versions](https://github.com/lxqt/lxqt-build-tools#current-minimum-versions). Compiling Qt from source is not trivial and is outside the scope of this document.   
 If you need to compile Qt, you may want to consult the resources on this topic and optionally tell us about your experience.   
 
 #### Arch Linux
