@@ -11,21 +11,17 @@ Website: [lxqt-project.org/wiki/](https://lxqt-project.org/wiki/)
 
 See [lxqt-project.org/wiki/editing-wiki](https://lxqt-project.org/wiki/editing-wiki).
 
-#### Merging PRs
+#### Making PRs
 
-Before merging edit PRs make sure that `update-wikis` is commented out in the workflow,
-otherwise the new page will be overwritten during import. The modified page would have to be copied
-manually in the GH Wiki. Therefor at the moment
-1. Update old wiki.
-2. Re-run both actions.
+Every page shows a "edit" link where changes can be committed.
+Merging triggers Github actions which will import the pcmanfm-qt wiki and rebuild the wiki pages.
 
-After editing the GH Wiki both workflows need to be re-run manually, with `update-wikis` enabled (uncommented).
-**Note**: Only jobs less then 30 days old can be re-run, so the only way to import from the legacy wiki is making a PR and merge it.
+**Note**: Only jobs less then 30 days old can be re-run, so the only way to import from the this wiki is making a PR and merge it.
 This needs to be addressed somehow in the future.
 
 ## Files
 
-* `update-wikis`: Script to import from GH wikis.
+* `update-pcmanfm-qt-wiki`: Script to import from GH wiki.
 * `.github/workflows/deploy-material.yml`: GH action.
 * `docs/mkdocs.yml`: Main config, exclude some pages, layout.
 * `docs/lxqt.wiki`: Markdown files.
