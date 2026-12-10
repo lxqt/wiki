@@ -8,12 +8,12 @@ The compositor can be chosen in "Session Settings" under "Wayland Settings". The
 For the supported compositors, minimal default settings based on their default settings are shipped and will be installed in `~/.config/lxqt/wayland/` folder at the first start, except for `kwin_wayland` and `labwc`, where the default configurations are used in `~/.config/`.
 
 !!! note
-     Some distributions, notably OpenSuse, may use also different location for labwc config.
+    Some distributions, notably OpenSuse, may use also different location for labwc config.
 
 GUI configuration tools are available for labwc ([labwc-tweaks](https://github.com/labwc/labwc-tweaks)), niri ([niri-settings](https://github.com/stefonarch/niri-settings)), Wayfire ([wcm](https://github.com/WayfireWM/wcm)) and kwin (Plasma's `systemsettings`. Customized menu entries for LXQt can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#kwin_wayland).
 
-> [!NOTE] 
-> Consider disabling the shortcut for exiting directly the compositor to avoid accidental killing of the session.
+!!! note
+    Consider disabling the shortcut for exiting directly the compositor to avoid accidental killing of the session.
 
 ## Disabled Components
 
@@ -84,7 +84,7 @@ lxqt-qdbus volume up|down|mute
 
 ## Global Scaling
 
-*The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland.* Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing. 
+*The global screen scaling of "LXQt Session Settings" is only for X11 and should not be used on Wayland.* Wayland supports per-monitor scaling, and best results can be achieved in the settings of the compositor, if existing.
 Examples:
 
 Hyprland: `monitor=,preferred,auto,1.2`
@@ -115,7 +115,7 @@ Three files are needed in order to use the advanced KDE Plasma portal which allo
 export XDG_CURRENT_DESKTOP=KDE
 
 # Execute the KDE desktop portal
-[ -x /usr/libexec/xdg-desktop-portal-kde ] && exec /usr/libexec/xdg-desktop-portal-kde 
+[ -x /usr/libexec/xdg-desktop-portal-kde ] && exec /usr/libexec/xdg-desktop-portal-kde
 [ -x /usr/lib/x86_64-linux-gnu/libexec/xdg-desktop-portal-kde ] && exec /usr/lib/x86_64-linux-gnu/libexec/xdg-desktop-portal-kde
 exec /usr/lib/xdg-desktop-portal-kde
 ```
@@ -192,7 +192,7 @@ monitorOffCommand_wayland=kscreen-doctor --dpms off
 ```bash
 monitorOffCommand_wayland=niri msg action power-off-monitors
 ```
-#### Hyprland 
+#### Hyprland
 ```bash
 monitorOffCommand_wayland=hyprctl dispatch dpms off
 ```
@@ -259,10 +259,10 @@ Custom command plugin can trigger actions for which shortcuts are configured, us
 Add to XKB_DEFAULT_OPTIONS: `grp_led:scroll`, example labwc:
 `XKB_DEFAULT_OPTIONS=grp:caps_toggle,grp_led:scroll`
 
-Add 
+Add
 ```bash
 if [ "$(cat /sys/class/leds/input3\:\:scrolllock/brightness)" == "1" ]; then echo "US";else echo "DE"; fi
-``` 
+```
 
 as command. Repeat every second. `/sys/class/leds/input3` can be different on different OS.
 

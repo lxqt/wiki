@@ -1,16 +1,24 @@
 #!/bin/bash
-# Do not sync GH wiki
+
+# Run locally to sync changes then make a PR.
+
+# Do not anymore sync GH wiki:
 # git clone https://github.com/lxqt/lxqt.wiki.git tmp/lxqt
 # mv -v tmp/lxqt/*.md docs/lxqt.wiki
+
 git clone https://github.com/lxqt/pcmanfm-qt.wiki.git tmp/pcmanfm-qt
 sed -i '7,26d' tmp/pcmanfm-qt/Home.md #removal of the table
 sed -i '1,4d' tmp/pcmanfm-qt/Home.md
 mv -v tmp/pcmanfm-qt/Home.md docs/lxqt.wiki/Pcmanfm-qt.md
 mv -v tmp/pcmanfm-qt/*.md docs/lxqt.wiki
+
 # convert [!NOTE] to material syntax
+# for some reason it works only on the first note here, so edit docs/lxqt.wiki/Pcmanfm-qt.md manually.
+
 sed -i -E ':a;N;$!ba;s/> \[!NOTE]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/Pcmanfm-qt.md
-sed -i -E ':a;N;$!ba;s/> \[!NOTE]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/custom_actions.md
-# convert [!WARNING] to material syntax
-sed -i -E ':a;N;$!ba;s/> \[!WARNING]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/Pcmanfm-qt.md
-sed -i -E ':a;N;$!ba;s/> \[!WARNING]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/custom_actions.md
+
+#sed -i -E ':a;N;$!ba;s/> \[!NOTE]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/custom_actions.md
+#convert [!WARNING] to material syntax
+# -i -E ':a;N;$!ba;s/> \[!WARNING]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/Pcmanfm-qt.md
+#sed -i -E ':a;N;$!ba;s/> \[!WARNING]\n> (.*)/!!! note\n     \1/'  docs/lxqt.wiki/custom_actions.md
 rm -rf tmp/*
