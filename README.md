@@ -13,19 +13,19 @@ See [lxqt-project.org/wiki/editing-wiki](https://lxqt-project.org/wiki/editing-w
 
 #### Making PRs
 
-Every page shows a "edit" link where changes can be committed.
-Merging triggers Github actions which will import the pcmanfm-qt wiki and rebuild the wiki pages.
+Every Wiki page shows a "edit" link where changes can be committed.
 
-**Note**: Only jobs less then 30 days old can be re-run, so the only way to import from the this wiki is making a PR and merge it.
-This needs to be addressed somehow in the future.
+#### Local Preview
+
+Running `mkdocs serve` in `docs` folder will display the local checkout in http://127.0.0.1:8000/
+
 
 ## Files
 
 * `update-pcmanfm-qt-wiki`: Script to import from GH wiki.
 * `.github/workflows/deploy-material.yml`: GH action.
-* `docs/mkdocs.yml`: Main config, exclude some pages, layout.
+* `docs/mkdocs.yml`: Main config, layout.
 * `docs/lxqt.wiki`: Markdown files.
   * `index.md`: Home page of https://lxqt-project.org/wiki/.
-  * `Home.md`: Home page of https://github.com/lxqt/lxqt/wiki/, not displayed int the new wiki.
   * `_assets`: Logos, css.
   
