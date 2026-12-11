@@ -11,16 +11,17 @@ In Linux, add the following line to the file `~/.xinitrc`.
 exec startlxqt
 ```
 
-In FreeBSD, add the following line to the file `~/.xinitrc`. 
+In FreeBSD, add the following line to the file `~/.xinitrc`.
 ```shell
 exec dbus-launch --exit-with-x11 ck-launch-session startlxqt
-``` 
+```
 The session can be launched by invoking `startx` shell command.
 
 !!! note
-     Ensure one of the following conditions is true regarding the `~/.xinitrc` file:
-> * only one entry exists
-> * multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit).
+    Ensure one of the following conditions is true regarding the `~/.xinitrc` file:
+  
+    * only one entry exists
+    * multiple entries follow the rules described [here](https://wiki.archlinux.org/title/xinit).
 
 ### Wayland
 
@@ -28,11 +29,11 @@ The Wayland session can be started directly invoking `startlxqtwayland`. It laun
 
 ## Launching by display managers
 
-Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available x11 sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times,while for the Wayland sessions the directory is `/usr/share/wayland-sessions/`. 
+Display managers like [SDDM](https://github.com/sddm/sddm), the one recommended for LXQt, or LightDM are looking for available x11 sessions in files `$XDG_DATA_DIRS/xsessions/*.desktop` where `$XDG_DATA_DIRS` is set to `/usr/share/` most of the times,while for the Wayland sessions the directory is `/usr/share/wayland-sessions/`.
 
-LXQt is providing the files `lxqt.desktop` and `lxqt-wayland.desktop` (if `lxqt-wayland-session` is installed) so its sessions should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.   
+LXQt is providing the files `lxqt.desktop` and `lxqt-wayland.desktop` (if `lxqt-wayland-session` is installed) so its sessions should normally be detected and made available by display managers automatically, restarting the latter may be needed upon installing LXQt.  
 
-Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.   
+Note if LXQt was installed in `/usr/local` file `lxqt.desktop` is stored in `/usr/local/share/xsessions` which is *not* considered by most display managers. So you'll either have to copy the file to `/usr/share/xsessions/` or create a symbolic link.  
 
 ## Known Issues
 
