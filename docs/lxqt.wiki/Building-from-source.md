@@ -47,7 +47,7 @@ zypper install cmake git
 
 ### Qt
 
-A Qt version ≥ 10.0 is required at the time of writing, checkout all [minimum versions](https://github.com/lxqt/lxqt-build-tools#current-minimum-versions). Compiling Qt from source is not trivial and is outside the scope of this document.   
+A Qt version ≥ 6.10 is required at the time of writing, checkout all [minimum versions](https://github.com/lxqt/lxqt-build-tools#current-minimum-versions). Compiling Qt from source is not trivial and is outside the scope of this document.   
 If you need to compile Qt, you may want to consult the resources on this topic and optionally tell us about your experience.   
 
 #### Arch Linux
