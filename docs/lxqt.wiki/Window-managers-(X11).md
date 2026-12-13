@@ -1,4 +1,4 @@
-LXQt does not provide its own window manager but any arbitrary window manager can be used, most notably Openbox, KWin (the window manager of KDE), and Xfwm4 (the window manager of Xfce).   
+LXQt does not provide its own window manager but any arbitrary window manager can be used, most notably Openbox, KWin (the window manager of KDE), and Xfwm4 (the window manager of Xfce).  
 
 The current window manager is stored in section `[General]` of file `session.conf`.
 ```ini
@@ -29,7 +29,7 @@ A configuration tool for picom is: [picom.conf](https://github.com/redtide/picom
 
 ### Openbox
 
-Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally found in `~/.config/openbox/`.   
+Configuration is handled by a configuration file [rc.xml](http://openbox.org/wiki/Help:Configuration), the user specific copy of which is normally found in `~/.config/openbox/`.  
 
 #### Shortcuts
 
@@ -46,8 +46,8 @@ An essential custom menu entry for kwin can be installed from [here](https://git
 #### Shortcuts
 KDE stores keyboard shortcuts in the `~/.config/kglobalshortcutsrc` configuration file. The GUI can be installed separately, but requires the complete `plasma-desktop` package.
 
-> [!NOTE]
-> Kwin version 6.*  does not start `kglobalacceld` automatically anymore, adding  `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart` is needed.
+!!! note
+    Kwin version 6.*  does not start `kglobalacceld` automatically anymore, adding  `/usr/lib/kglobalacceld` in LXQt `Session Settings > Autostart` is needed.
 
 #### Issues
 
@@ -74,20 +74,23 @@ The settings in `~/.config/kdeglobals` are not respected outside of Plasma. The 
 
 ### Xfwm4
 
-Three tools are provided to configure this window manager.   
+Three tools are provided to configure this window manager.  
 * Window Manager: Basic settings. Binary `xfwm4-settings`, desktop entry file `xfce-wm-settings.desktop`.
 * Window Manager Tweaks: Additional / advanced settings. Binary `xfwm4-tweaks-settings`, desktop entry file `xfce-wmtweaks-settings.desktop`.
 * Workspaces: Configures the virtual desktops. Binary `xfwm4-workspace-settings`, desktop entry file `xfce-workspaces-settings.desktop`.
 
-> [!NOTE]
-> All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu. In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/`, or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time. The latter is the preferred solution as it won't be overwritten by updates:
- ```
+!!! note
+    All desktop entry files mentioned above have by default key `OnlyShowIn=XFCE;` and will thus not be visible in LXQt sessions including the panel's main menu.
+  
+In order to use these desktop entry files in LXQt sessions remove this line either in the system copy of the files, normally in `/usr/share/applications/` or in a user specific copy which has to be placed in `~/.local/share/applications/` most of the time. The latter is the preferred solution as it won't be overwritten by updates:
+  
+```
  mkdir ~/.local/share/applications
  cp /usr/share/applications/xfce-w* ~/.local/share/applications
-
-> [!NOTE] 
-> Those files ready for use can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#xfwm4).
 ```
+
+Those files ready for use can be installed from [here](https://github.com/lxqt/lxqt-WM-integration-files#xfwm4).
+
 #### Shortcuts
 
 Shortcuts can be modified in _Preferences > Window Manager >  Keyboard_ , binary `xfwm4-settings`.
