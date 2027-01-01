@@ -5,7 +5,7 @@ Basic knowledge of the respective package management tools is required and not w
 For a list of LXQt versions on various distributions, please check https://repology.org/project/lxqt-session/versions.
 
 !!! note
-     If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers. Consult "Building from Source" if you want the latest LXQt on such a distribution. 
+     If your distribution has an older package version, please do not report bugs on Github, but rather on their respective bug trackers. Consult [Building from Source](https://lxqt-project.org/wiki/Building-from-source.html) if you want the latest LXQt on such a distribution. 
 
 ## Arch Linux
 
@@ -21,7 +21,7 @@ Nearly identical as Arch Linux.
 
 ### Debian
 
-LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bookworm" and LXQt 2.1.x in Debian 13 "Trixie"). There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications. See https://github.com/lxqt/lxqt/discussions/2712 for LXQt 2.2 in Debian Trixie. 
+LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bookworm" and LXQt 2.1.x in Debian 13 "Trixie"). There are metapackages `lxqt-core` providing core features and `lxqt` providing LXQt as a whole plus some additional applications. See https://github.com/lxqt/lxqt/discussions/2712 for LXQt 2.4 in Debian Trixie. 
 
 ### Ubuntu, Derivatives
 
@@ -29,10 +29,6 @@ LXQt is available in Debian's official repositories (LXQt 1.2.0 in Debian 12 "bo
 
 LXQt is available in the official repositories as of Ubuntu 18.04 "Bionic Beaver" and later.
 The metapackages are the same as in Debian.   
-
-#### PPAs
-
-A ppa with LXQt 1.4.x packages for Ubuntu "Jammy Jellyfish" 22.04 LTS and 24.04 "Noble Numbat" is [available](https://launchpad.net/~lubuntu-dev/+archive/ubuntu/backports/+packages),
 
 ## Fedora
 
@@ -47,11 +43,6 @@ LXQt is available in the official repositories. You can find information about i
 LXQt stable releases are made available via the official Gentoo repository.  You can find information about installing [here](https://wiki.gentoo.org/wiki/LXQt).
 
 Additionally, "live ebuilds" using git commits can be found from the Qt overlay.
-
-
-## Mageia
-
-A meta-package to install LXQt on Mageia's latest release can be found [here](http://mageia.madb.org/package/show/application/0/name/task-lxqt).    
 
 ## openSUSE
 
