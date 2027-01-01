@@ -1,9 +1,9 @@
 Once you've got LXQt running you may want to look for additional software
 complementing the desktop environment, in particular if you're new to LXQt,
 Qt desktop environments or even Linux altogether.
-So here's an overview what you may want to have a look at.   
+So here's an overview what you may want to have a look at.  
 More comprehensive lists of apps can e. g. be found
-in the wikis of Linux distributions [Arch Linux], [Manjaro] or [Gentoo].   
+in the wikis of Linux distributions [Arch Linux], [Manjaro] or [Gentoo].  
 
 ## Display managers
 
@@ -13,7 +13,7 @@ display manager like GDM or LightDM is working, too.
 ## Complementary tools geared towards LXQt
 
 A number of complementary tools exist providing features not included
-in the desktop environment itself (yet).   
+in the desktop environment itself (yet).  
 
 ### UI
 
@@ -48,7 +48,7 @@ including a tray icon.
 * [QDirStat]   - Qt-based directory statistics. KDirStat without any KDE.
 * [Qtilities]  - Qt Utilities collection
 * [Qmmp]       - Qt based audio-player
-* [Qlipper]    - Clipboard management. 
+* [Qlipper]    - Clipboard management.
 * [Qpdfview]     - Pfd and document viewer
 * [Quassel]    - Distributed IRC client
 * [QVKbd]      - Virtual keyboard written in Qt
@@ -62,8 +62,8 @@ including a tray icon.
 [Arch Linux]:       https://wiki.archlinux.org/index.php/List_of_applications
 [Manjaro]:          https://wiki.manjaro.org/index.php?title=List_of_Qt_Applications
 [Gentoo]:           https://wiki.gentoo.org/wiki/Qt_Desktop_applications
-[copyQ]:            https://hluk.github.io/CopyQ] 
-[audacious]:        https://github.com/audacious-media-player 
+[copyQ]:            https://hluk.github.io/CopyQ
+[audacious]:        https://github.com/audacious-media-player
 [brightness-slider]: https://github.com/stefonarch/brightness-slider
 [cmst]:             https://github.com/andrew-bibb/cmst
 [Crystal Dock]:     https://github.com/dangvd/crystal-dock
@@ -98,5 +98,5 @@ including a tray icon.
 [sddm-conf]:        https://github.com/qtilities/sddm-conf
 [strawberry]:       https://www.strawberrymusicplayer.org/
 [vokoscreen]:       https://linuxecke.volkoh.de/vokoscreen/vokoscreen.html
-[wallutils]:        https://github.com/xyproto/wallutils 
+[wallutils]:        https://github.com/xyproto/wallutils
 

@@ -12,8 +12,8 @@ Right click the panel's "Main Menu" or "Fancy Menu" widget and choose Configure 
 * `lxqt-applications.menu`: The default menu.
 * `lxqt-applications-compact.menu` Can be used in both Mainmenu and Fancymenu, in Mainmenu it will generate a two-level layout.
 
-> [!Note]
-> `lxqt-applications-compact.menu` does not display a probable "Wine" category because `~/.config/menus/applications-merged` does not match "compact". Renaming it to "compact-merged" will fix that.
+!!! Note
+    `lxqt-applications-compact.menu` does not display a probable "Wine" category because `~/.config/menus/applications-merged` does not match "compact". Renaming it to "compact-merged" will fix that.
 
 LXQt 2.3 and later:
 * `lxqt-panel-applications.menu` Default menu for Fancymenu.
@@ -28,7 +28,7 @@ See also [lxqt-project.org/blog/2022/06/18/menu-editing-in-lxqt/](https://lxqt-p
 
 ## Panel Profiles
 
-By installing [lxqt-panel-profiles](https://codeberg.org/MrReplikant/lxqt-panel-profiles/)  different panel configurations can be backuped and restored. 
+By installing [lxqt-panel-profiles](https://codeberg.org/MrReplikant/lxqt-panel-profiles/)  different panel configurations can be backuped and restored.
 
 ## Custom Command Widget
 
@@ -48,7 +48,7 @@ On left click: "filelight" or similar tools
 <img width="136" height="44" alt="41 °C" src="https://github.com/user-attachments/assets/fd413e8f-4109-4281-86f5-99ea75839c77" />
 
 ```bash
-acpi -t |awk {'print $4'}|sed 's/.0$//' 
+acpi -t |awk {'print $4'}|sed 's/.0$//'
 ```
 ```bash
 cat /sys/class/thermal/thermal_zone0/temp |cut -c1,2
@@ -96,4 +96,4 @@ vnstat -m|grep estim|awk '{print $8 $9}
 
 ## Plugin Keyboard-Indicator
 
-It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`. 
+It is possible to show country flags instead of the  ISO code  for the keyboard layout installing `iso-flags-svg` or `iso-flags-png` if provided by the distribution in use. An independent set can be found [here](https://github.com/hampusborgos/country-flags). The path to the folder containing the flags has to be configured manually, example `/usr/share/iso-flags-svg/country-4x3/%1.svg`.

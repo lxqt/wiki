@@ -53,18 +53,7 @@ markdown_extensions:
       permalink: '#'
 plugins:
   - search:
-  - exclude:
-      glob:
-        - "Config*.md"
-        - "Infrastructure-Fellows.md"
-        - "TODO-for-Wayland.md"
-        - "_Sidebar.md"
-        - "How-To-Release-A-New-Version-of-LXQt.md"
-        - "Maintaining-a-good-new-dev-experience.md"
-        - "Home.md"
-        - "_Footer.md"
-      regex:
-#        - '.*\.(tmp|bin|tar)$'
+
 extra_css:
   - _assets/lxqt.css
 
