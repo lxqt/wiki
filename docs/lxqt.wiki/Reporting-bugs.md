@@ -14,10 +14,10 @@ All components and applications have their **own** issue tracker on GitHub, for 
 * [LXImage-Qt](https://github.com/lxqt/lximage-qt/issues)
 * [QTerminal](https://github.com/lxqt/qterminal/issues)
 ## Website 
-* [lxqt-project.org](https://github.com/lxqt/lxqt.github.io/issues)
+* [lxqt.github.io/issues](https://github.com/lxqt/lxqt.github.io/issues)
 
-Please use the template, and where none is show include relevant information:
-* LXQt Version
-* Distribution
-* Window manager or Wayland compositor
-* Steps to reproduce
+Please use the template, and where none is shown include relevant information:
+- LXQt Version
+- Distribution
+- Window manager or Wayland compositor
+- Steps to reproduce
